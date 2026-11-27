@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "biohack-app",
+    "slug": "biohack-app",
+    "version": "1.0.0",
+    "extra": {
+      "analyticsEndpoint": "",
+      "crashEndpoint": "",
+      "featureFlagsUrl": "",
+      "freeReleaseMode": false,
+      "aiFoodEndpoint": "",
+      "premiumProfileEndpoint": "",
+      "rolloutChannel": "trial"
+    },
+    "plugins": ["expo-notifications"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050505"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.biohack.app"
+    },
+    "android": {
+      "package": "com.biohack.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    }
+  }
+}
